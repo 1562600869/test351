@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沙盘物质模拟器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>沙盘物质模拟器</h1>
+        <div class="main">
+            <div class="panel">
+                <h2>物质选择</h2>
+                <div class="materials">
+                    <button class="material-btn active" data-material="sand">
+                        <span class="color-preview" style="background: #e6c86e;"></span>
+                        沙子
+                    </button>
+                    <button class="material-btn" data-material="water">
+                        <span class="color-preview" style="background: #4a90e2;"></span>
+                        水
+                    </button>
+                    <button class="material-btn" data-material="fire">
+                        <span class="color-preview" style="background: #ff6b35;"></span>
+                        火
+                    </button>
+                    <button class="material-btn" data-material="stone">
+                        <span class="color-preview" style="background: #808080;"></span>
+                        石头
+                    </button>
+                    <button class="material-btn" data-material="smoke">
+                        <span class="color-preview" style="background: #a0a0a0;"></span>
+                        烟
+                    </button>
+                    <button class="material-btn" data-material="seed">
+                        <span class="color-preview" style="background: #8b4513;"></span>
+                        种子
+                    </button>
+                    <button class="material-btn" data-material="plant">
+                        <span class="color-preview" style="background: #228b22;"></span>
+                        植物
+                    </button>
+                    <button class="material-btn" data-material="wood">
+                        <span class="color-preview" style="background: #a0522d;"></span>
+                        木头
+                    </button>
+                </div>
+                <h2>工具</h2>
+                <div class="tools">
+                    <button class="tool-btn" data-tool="eraser">
+                        <span class="color-preview" style="background: #ffffff; border: 1px solid #ccc;"></span>
+                        橡皮擦
+                    </button>
+                    <button class="tool-btn" id="clear-btn">清空画布</button>
+                </div>
+                <h2>速度控制</h2>
+                <div class="speed-control">
+                    <button class="speed-btn active" data-speed="0">暂停</button>
+                    <button class="speed-btn" data-speed="1">1x</button>
+                    <button class="speed-btn" data-speed="2">2x</button>
+                </div>
+                <div class="brush-size">
+                    <label for="brush-size">画笔大小: <span id="brush-value">3</span></label>
+                    <input type="range" id="brush-size" min="1" max="8" value="3">
+                </div>
+                <div class="info">
+                    <p>格子: 128 × 128</p>
+                    <p>每格: 4 × 4 像素</p>
+                </div>
+            </div>
+            <div class="canvas-container">
+                <canvas id="sim-canvas" width="512" height="512"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
